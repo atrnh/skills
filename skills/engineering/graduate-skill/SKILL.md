@@ -1,6 +1,6 @@
 ---
 name: graduate-skill
-description: Use when a personal or incubating skill is ready to publish, or when a maintenance run proposes a graduation candidate with evidence. Moves the skill from an incubator such as `~/.agents/skills` or a host skill folder into a plugin repo. It picks the destination repo, domain folder, and plugin, and checks the skill for personal paths, names, and preferences. It leaves exactly one copy, updates manifests and the README skill table, and relinks Claude, Codex, and Cursor. Also use to plan or dry-run a graduation, or to find duplicate copies of a skill.
+description: Use when a personal or incubating skill is ready to publish, or when a maintenance run proposes a graduation candidate with evidence. Moves the skill from an incubator such as `~/.agents/skills` or a host skill folder into a plugin repo. It picks the destination repo, domain folder, and plugin, and checks the skill for personal paths, names, and preferences. It leaves exactly one copy, updates manifests and the README skill table, and relinks Claude, Codex, Cursor, and Antigravity. Also use to plan or dry-run a graduation, or to find duplicate copies of a skill.
 ---
 
 # Graduate skill

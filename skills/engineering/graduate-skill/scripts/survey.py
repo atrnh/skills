@@ -22,7 +22,8 @@ MANAGED_MARKERS = (".aws-skill-metadata", ".installed-version")
 def skill_folders():
     codex = Path(os.environ.get("CODEX_HOME", HOME / ".codex"))
     return [HOME / ".agents/skills", HOME / ".claude/skills", codex / "skills",
-            HOME / ".cursor/skills", HOME / ".copilot/skills"]
+            HOME / ".cursor/skills", HOME / ".copilot/skills",
+            HOME / ".gemini/config/skills"]
 
 
 def plugin_caches():
