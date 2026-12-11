@@ -45,7 +45,7 @@ Confirm that the skill exists in the destination's main checkout, not only in a 
 
 - **Links:** remove each `link` entry from the survey that points at an old copy. Remove only the symlink, with `rm <link>`, never recursively.
 - **Incubator copy:** run `git -C <incubator> rm -r <source-path>` and commit `chore: graduate <skill> to <destination repo>`. Step 1 left no uncommitted changes, so this needs no force.
-- **Host copies:** move a copy to the Trash, with `trash <path>` on macOS, when its digest matches the source. When it differs, show the difference and ask.
+- **Host copies:** move a copy to the Trash, with `trash <path>` on macOS, when its digest matches the source. When it differs, show the difference and ask. If `~/.gemini/config/skills.json` names the retired skill in an `include_only` list for that host folder, remove it from `include_only` (and drop the entry if the list becomes empty).
 - **Claude-synced copies:** the Claude app restores these, so local removal doesn't last. Ask the user to remove the skill from their Claude account's skills.
 - **Copies in other repos,** such as a retired fork: report them and ask.
 
@@ -62,7 +62,7 @@ python3 <skills-repo>/scripts/skill-links.py link <destination>/<dest-path>
 python3 <skills-repo>/scripts/skill-links.py status <destination>/<dest-path>
 ```
 
-`link` accepts one skill directory or a directory of skills. It links into `~/.claude/skills` and `~/.codex/skills`, which Cursor also reads. `unlink` removes the links it made under a path. Read the script's `--help` before running it, and follow it where it differs from this description.
+`link` accepts one skill directory or a directory of skills. It links into `~/.claude/skills` and `~/.codex/skills` (which Cursor also reads) and registers the skill's parent directory in `~/.gemini/config/skills.json` for Antigravity (removing any legacy symlinks in `~/.gemini/config/skills`). `unlink` removes the links and manifest entries it manages under a path. Read the script's `--help` before running it, and follow it where it differs from this description.
 
 The script refuses to link a skill while an unmanaged copy with the same name exists in any folder these hosts load or in an installed plugin. If it refuses, a copy you haven't handled is still in place. Find it in the survey and go back to its row in the proposal.
 

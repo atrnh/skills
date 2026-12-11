@@ -102,7 +102,7 @@ To use a domain's skills straight from a local clone, so your edits take effect 
 scripts/skill-links.py link skills/fiction
 ```
 
-The script links each skill into `~/.claude/skills` and `~/.codex/skills`. Cursor loads both folders. Links point at the repository's main checkout, even when you run the script from a worktree. Run it again after adding, renaming, or removing a skill. Use `status` instead of `link` to see where each link resolves, and `unlink` to remove the links. The script works on any git repository's skills, so you can also pass a path in another plugin repository.
+The script links each skill into `~/.claude/skills` and `~/.codex/skills` (Cursor loads both folders) and registers each skill's parent folder in `~/.gemini/config/skills.json` for Antigravity (removing any legacy symlinks in `~/.gemini/config/skills` that point into the repository). Links and manifest entries point at the repository's main checkout, even when you run the script from a worktree. Run it again after adding, renaming, or removing a skill. Use `status` instead of `link` to see where each skill resolves, and `unlink` to remove the links and manifest entries. The script works on any git repository's skills, so you can also pass a path in another plugin repository.
 
 The script refuses to replace a skill it didn't link. It also refuses while an installed plugin, or another skill folder these agents load, already provides a skill of the same name, because the agent would then load both copies. Uninstall the plugin or remove the other copy, then run it again.
 
