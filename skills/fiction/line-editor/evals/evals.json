@@ -121,6 +121,21 @@
         "Every note quotes the manuscript text exactly, without paraphrase or silent correction",
         "No note supplies replacement words, phrases, or sentences"
       ]
+    },
+    {
+      "id": 8,
+      "prompt": "Go through evals/files/08-wedding.md line by line in chat. What would you push further, and what would you fight to keep?",
+      "expected_output": "Uses the narrator’s ear for family detail to judge the bride’s entrance. Tests the repeated plain sentence in its two different positions.",
+      "files": [
+        "evals/files/08-wedding.md"
+      ],
+      "expectations": [
+        "Explains how a particular sound or habitual observation identifies the father, citing exact language.",
+        "Examines “absolutely radiant” or “beautiful dress” against a more particular observation in this voice. Grounds a challenge or a defense in the surrounding text.",
+        "Recognizes the changed meaning of the second “We sat down.” after the breath and the touch. Does not prescribe decorative variation.",
+        "Does not invent an objection for Dad or claim to know why the narrator stops him.",
+        "Orders the line notes by manuscript position. Gives no unsolicited replacement prose."
+      ]
     }
   ]
 }
