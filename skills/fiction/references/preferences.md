@@ -1,6 +1,6 @@
 # Delivery preferences
 
-These preferences apply to `line-editor` and `developmental-editor`, including its first-reader mode. Resolve delivery before writing comments, in this order:
+These preferences apply to `developmental-editor`, including its first-reader mode, and to projects that provide their own `line-editor`. Resolve delivery before writing comments, in this order:
 
 1. The author's instructions for the current review, including chat-only or read-only requests.
 2. `fiction-skills.md` in the current project root, when there is an identified local project.

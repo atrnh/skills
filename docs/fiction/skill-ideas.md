@@ -6,8 +6,7 @@ prototype, storage format, or new skill has been approved by these notes.
 
 ## Starting point
 
-The repository already has `story-bible`, `developmental-editor`, and `line-editor`
-skills, with a shared [editorial contract](../../skills/fiction/references/editorial-contract.md).
+The `story-bible` and `developmental-editor` skills share an [editorial contract](../../skills/fiction/references/editorial-contract.md).
 New skills should reuse that contract, preserve author authority, and distinguish
 manuscript evidence from decisions, plans, possibilities, and interpretations.
 
