@@ -13,7 +13,7 @@ Each skill lives in a folder named for its domain, such as `skills/fiction/`. Th
 | General | Principles and workflows whose guidance transfers intact across domains. |
 | Engineering | Building and maintaining software, extensions, and internal tooling. |
 | Documentation | Helping readers understand and use systems through explanations, procedures, reference material, and guides. |
-| Fiction | Developing, editing, and keeping a story bible for Ashley's fiction. Skills here share the editorial contract in `skills/fiction/references/`; the editors also share its review conduct and delivery guidance. |
+| Fiction | Developing, editing, and keeping a story bible for Ashley's fiction. Skills here share the editorial contract in `skills/fiction/references/`. The developmental editor also follows its review conduct and delivery guidance. |
 | Personal | Ashley's own assistant workflows, such as sending messages on her behalf and saving responses to Obsidian. |
 
 Domains follow the primary audience and purpose of the work. File format and technology alone do not determine the domain:
@@ -33,7 +33,6 @@ General skills apply alongside domain skills. When domain guidance differs, the 
 | [Sync from the source of truth](skills/engineering/sync-from-the-source-of-truth/SKILL.md) | Engineering | Define ownership of synchronized values before reconciling them. |
 | [Graduate skill](skills/engineering/graduate-skill/SKILL.md) | Engineering | Move a tested skill into the plugin repo that fits it, leaving one copy that every host links to. |
 | [Developmental editor](skills/fiction/developmental-editor/SKILL.md) | Fiction | Give candid structural critique or a spoiler-bounded first-reader response. |
-| [Line editor](skills/fiction/line-editor/SKILL.md) | Fiction | Edit prose closely for local reader effect while preserving deliberate style. |
 | [Grill my story](skills/fiction/grill-my-story/SKILL.md) | Fiction | Pressure-test a premise, character choice, scene, or plot problem through questioning. |
 | [Review fiction](skills/fiction/review-fiction/SKILL.md) | Fiction | Critique a chapter in a two-column HTML page with anchored comments. |
 | [Story bible](skills/fiction/story-bible/SKILL.md) | Fiction | Build and query a fiction wiki that tracks evidence, canon status, and chronology. |
